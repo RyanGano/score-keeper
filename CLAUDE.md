@@ -22,7 +22,7 @@ Type checking is part of `build` (Vite's esbuild transform does not type-check, 
 
 **`npm run lint` currently exits non-zero** on 8 pre-existing `react-hooks` errors (setState-inside-useEffect in roll-through-the-ages and skull-king-player-status-card). It is intentionally not wired into CI.
 
-`src/__tests__/` exists but is currently empty — **there are no tests in the repo**. The Vitest harness is wired and working (jsdom, testing-library, a `window.matchMedia` stub in `src/setup-tests.ts` that react-bootstrap's Offcanvas needs), so new tests only need writing. `vitest.passWithNoTests` keeps CI green until then.
+Tests live in `src/__tests__/` as `*.test.ts` (pure scoring/logic) and `*.test.tsx` (components via testing-library). They currently cover first-hand-last-hand, general-points, and the signed-number input helpers. The Vitest harness uses jsdom, testing-library, and a `window.matchMedia` stub in `src/setup-tests.ts` that react-bootstrap's Offcanvas needs. `passWithNoTests` is still set in `vite.config.ts`, a leftover from before any tests existed.
 
 ## CI
 
