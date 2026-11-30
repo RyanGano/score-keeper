@@ -1,6 +1,6 @@
 {
-  "short_name": "React App",
-  "name": "Create React App Sample",
+  "short_name": "Score Keeper",
+  "name": "Score Keeper",
   "icons": [
     {
       "src": "/icons/android-icon-36x36.png",
